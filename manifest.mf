@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Specification-Title: shanhaiscroll
+Implementation-Title: ShanhaiScroll
+Implementation-Version: 0.18.2
+MixinConfigs: shanhaiscroll.mixins.json
